@@ -100,10 +100,10 @@ Key Analysis:
 
 | File                                                                  | Description                      |
 | --------------------------------------------------------------------- | -------------------------------- |
-| [Customer Dashboard](Dashboard/Credit-Card-Customer-Report.png)       | Customer analytics screenshot    |
-| [Transaction Dashboard](Dashboard/Credit-Card-Transaction-Report.png) | Transaction analytics screenshot |
-| [Project Documentation](Documentation/Credit-Card-Project-Report.pdf) | Detailed project report          |
-| [Power BI Dashboard](PowerBI/Credit-Card-Analytics.pbix)              | Downloadable Power BI file       |
+| [Customer Dashboard](https://github.com/Murtazakhan07/Credit-Card-Analytics-Excel-SQL-PowerBI/blob/main/Credit%20Card%20Customer%20Report.png)       | Customer analytics screenshot    |
+| [Transaction Dashboard](https://github.com/Murtazakhan07/Credit-Card-Analytics-Excel-SQL-PowerBI/blob/main/Credit%20Card%20Transaction%20Report.png) | Transaction analytics screenshot |
+| [Project Documentation](https://github.com/Murtazakhan07/Credit-Card-Analytics-Excel-SQL-PowerBI/blob/main/Credit%20Card%20Financial%20Analysis%20Dashboard.pdf) | Detailed project report          |
+| [Power BI Dashboard](https://github.com/Murtazakhan07/Credit-Card-Analytics-Excel-SQL-PowerBI/blob/main/Credit%20Card%20Financial%20Analysis.pbix)              | Downloadable Power BI file       |
 
 ## Skills Demonstrated
 
