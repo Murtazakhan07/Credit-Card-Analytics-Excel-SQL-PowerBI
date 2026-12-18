@@ -27,6 +27,7 @@ To develop a comprehensive credit card weekly dashboard that provides real-time 
 ##  Dashboard Preview
 
 ### 1. Credit Card Customer Report
+https://github.com/Murtazakhan07/Credit-Card-Analytics-Excel-SQL-PowerBI/blob/main/Credit%20Card%20Customer%20Report.png
 
 Analyzes customer demographics, revenue contributions, and customer segments.
 
@@ -44,6 +45,7 @@ Key Analysis:
 
 
 ### 2. Credit Card Transaction Report
+https://github.com/Murtazakhan07/Credit-Card-Analytics-Excel-SQL-PowerBI/blob/main/Credit%20Card%20Transaction%20Report.png
 
 Provides insights into transaction performance and customer spending patterns.
 
